@@ -1,0 +1,132 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<section class="ckfs-hero py-5">
+    <div class="container py-4">
+        <div class="row justify-content-center text-center">
+            <div class="col-lg-8">
+                <h1 class="ckfs-hero-title mb-4">Quản lý Bếp trung tâm và Franchise toàn diện</h1>
+                <p class="ckfs-hero-lead text-secondary mb-4">
+                    Tự động hóa vận hành, số hóa công thức và kiểm soát chất lượng đồng nhất cho toàn chuỗi cửa hàng với công nghệ hiện đại.
+                </p>
+                <div class="d-flex gap-3 justify-content-center flex-wrap">
+                    @if (User.Identity?.IsAuthenticated == true)
+                    {
+                        <a asp-controller="Recipes" asp-action="Index" class="btn btn-primary btn-lg px-4">
+                            Vào Công thức →
+                        </a>
+                    }
+                    else
+                    {
+                        <a asp-controller="Auth" asp-action="Login" asp-route-returnUrl="/Recipes" class="btn btn-primary btn-lg px-4">
+                            Bắt đầu ngay →
+                        </a>
+                        <a asp-controller="Home" asp-action="Privacy" class="btn btn-outline-dark btn-lg px-4">Xem thêm</a>
+                    }
+                </div>
+                <p class="small text-muted mt-4">Hệ thống quản lý công thức & bếp trung tâm cho chuỗi cửa hàng</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="ckfs-section-title text-center mb-4">Tính năng đột phá cho chuỗi nhà hàng</h2>
+        <p class="text-center text-secondary mb-5">Hệ thống tích hợp mọi công cụ cần thiết để bạn mở rộng quy mô kinh doanh, đảm bảo tính nhất quán trên toàn hệ thống.</p>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="card ckfs-card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="ckfs-icon-circle bg-primary bg-opacity-10 text-primary rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 56px; height: 56px;">📋</div>
+                        <h5 class="card-title">Số hóa công thức</h5>
+                        <p class="card-text small text-muted">Quản lý công thức chuẩn, nguyên liệu và định lượng cho từng món, đồng nhất toàn chuỗi.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card ckfs-card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="ckfs-icon-circle bg-primary bg-opacity-10 text-primary rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 56px; height: 56px;">🏢</div>
+                        <h5 class="card-title">Kiểm soát Franchise</h5>
+                        <p class="card-text small text-muted">Đồng bộ menu, giá và quy trình giữa bếp trung tâm và các cửa hàng franchise.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card ckfs-card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="ckfs-icon-circle bg-primary bg-opacity-10 text-primary rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 56px; height: 56px;">📦</div>
+                        <h5 class="card-title">Cung ứng & định lượng</h5>
+                        <p class="card-text small text-muted">Tính toán nguyên liệu theo công thức, hỗ trợ dự trữ và đặt hàng cho bếp trung tâm.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card ckfs-card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="ckfs-icon-circle bg-primary bg-opacity-10 text-primary rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 56px; height: 56px;">📊</div>
+                        <h5 class="card-title">Báo cáo thời gian thực</h5>
+                        <p class="card-text small text-muted">Theo dõi hiệu suất bếp, lượng tiêu thụ và chất lượng theo từng cửa hàng.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <h2 class="ckfs-section-title text-center mb-4">Quy trình vận hành tối ưu</h2>
+        <p class="text-center text-secondary mb-5">Chỉ với 3 bước đơn giản để quản trị toàn bộ hệ thống bếp trung tâm và franchise.</p>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card ckfs-card border-0 shadow-sm h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="ckfs-icon-circle bg-primary bg-opacity-10 text-primary rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 64px; height: 64px;">📖</div>
+                        <h5 class="card-title">Bếp Trung Tâm</h5>
+                        <p class="card-text text-muted">Chuẩn hóa công thức, định lượng và quy trình chế biến tại bếp trung tâm.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card ckfs-card border-0 shadow-sm h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="ckfs-icon-circle bg-primary bg-opacity-10 text-primary rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 64px; height: 64px;">⇄</div>
+                        <h5 class="card-title">Phân phối thông minh</h5>
+                        <p class="card-text text-muted">Đồng bộ nguyên liệu và bán thành phẩm từ bếp trung tâm tới các cửa hàng.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card ckfs-card border-0 shadow-sm h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="ckfs-icon-circle bg-primary bg-opacity-10 text-primary rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 64px; height: 64px;">🏪</div>
+                        <h5 class="card-title">Vận hành cửa hàng</h5>
+                        <p class="card-text text-muted">Cửa hàng franchise vận hành theo chuẩn, đảm bảo chất lượng đồng nhất.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 bg-primary text-white">
+    <div class="container text-center py-4">
+        <h2 class="ckfs-section-title mb-3">Sẵn sàng bắt đầu?</h2>
+        <p class="mb-4 opacity-90">Quản lý công thức và bếp trung tâm ngay hôm nay. Đăng nhập để truy cập module Công thức.</p>
+        @if (User.Identity?.IsAuthenticated == true)
+        {
+            <a asp-controller="Recipes" asp-action="Index" class="btn btn-light btn-lg px-4">
+                Vào Công thức →
+            </a>
+        }
+        else
+        {
+            <a asp-controller="Auth" asp-action="Login" asp-route-returnUrl="/Recipes" class="btn btn-light btn-lg px-4">
+                Vào Công thức →
+            </a>
+        }
+    </div>
+</section>

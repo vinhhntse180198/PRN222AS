@@ -1,0 +1,69 @@
+:root {
+  --ckfs-primary: #0d6efd;
+  --ckfs-primary-dark: #0a58ca;
+  --ckfs-footer-bg: #1e3a5f;
+}
+
+html {
+  font-size: 14px;
+  position: relative;
+  min-height: 100%;
+}
+
+@media (min-width: 768px) {
+  html { font-size: 16px; }
+}
+
+body {
+  margin-bottom: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.ckfs-body { min-height: 100vh; display: flex; flex-direction: column; }
+.ckfs-main {
+  flex: 1;
+  background: linear-gradient(180deg, #e8f4fc 0%, #d4ebf7 50%, #b8dff0 100%);
+  min-height: calc(100vh - 120px);
+}
+
+.ckfs-navbar {
+  background: #fff !important;
+  border-bottom: 1px solid #e9ecef;
+  box-shadow: 0 1px 2px rgba(0,0,0,.04);
+}
+.ckfs-brand { color: var(--ckfs-primary) !important; font-size: 1.25rem; }
+.ckfs-nav-link { color: #333 !important; font-weight: 500; }
+.ckfs-nav-link:hover { color: var(--ckfs-primary) !important; }
+
+.ckfs-hero-title {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  font-weight: 700;
+  color: #1a1a2e;
+}
+.ckfs-hero-lead { font-size: 1.1rem; }
+.ckfs-section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.ckfs-card {
+  border-radius: 12px;
+  transition: transform .2s, box-shadow .2s;
+}
+.ckfs-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.1) !important;
+}
+
+.ckfs-login-section { background: linear-gradient(180deg, #f8f9fa 0%, #fff 100%); }
+.ckfs-login-card { border-radius: 16px; overflow: hidden; }
+
+.ckfs-footer {
+  background: var(--ckfs-footer-bg);
+  color: #fff;
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, .25);
+}

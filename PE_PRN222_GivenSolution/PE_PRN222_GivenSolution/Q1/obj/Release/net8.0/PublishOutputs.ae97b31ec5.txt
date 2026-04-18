@@ -1,0 +1,5 @@
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\Q1_vinhhntse180198\Q1.exe
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\Q1_vinhhntse180198\Q1.dll
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\Q1_vinhhntse180198\Q1.deps.json
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\Q1_vinhhntse180198\Q1.runtimeconfig.json
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\Q1_vinhhntse180198\Q1.pdb

@@ -1,0 +1,46 @@
+@{
+    ViewData["Title"] = "Đăng nhập";
+    var returnUrl = ViewData["ReturnUrl"] as string;
+    Layout = "_Layout";
+}
+
+<section class="ckfs-login-section py-5">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-5 col-lg-4">
+                <div class="card ckfs-login-card border-0 shadow">
+                    <div class="card-body p-4 p-md-5">
+                        <div class="text-center mb-4">
+                            <h2 class="ckfs-section-title mb-2">Đăng nhập</h2>
+                            <p class="text-muted small">Truy cập module Công thức và quản lý bếp trung tâm</p>
+                        </div>
+                        <form asp-action="Login" method="post">
+                            <input type="hidden" name="returnUrl" value="@returnUrl" />
+                            @Html.AntiForgeryToken()
+                            @if (!ViewData.ModelState.IsValid && ViewData.ModelState.ErrorCount > 0)
+                            {
+                                <div asp-validation-summary="All" class="alert alert-danger py-2 small" role="alert"></div>
+                            }
+                            <div class="mb-3">
+                                <label for="userName" class="form-label fw-medium">UserName</label>
+                                <input type="text" name="userName" id="userName" class="form-control form-control-lg" placeholder="Nhập tên đăng nhập" required autofocus />
+                            </div>
+                            <div class="mb-4">
+                                <label for="password" class="form-label fw-medium">Password</label>
+                                <input type="password" name="password" id="password" class="form-control form-control-lg" placeholder="Nhập mật khẩu" required />
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 btn-lg mb-3">Đăng nhập</button>
+                            <div class="text-center">
+                                <a asp-controller="Home" asp-action="Index" class="text-decoration-none small text-muted">← Quay lại Trang chủ</a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

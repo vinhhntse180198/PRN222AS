@@ -1,0 +1,38 @@
+@model IList<string>
+@{
+    ViewData["Title"] = "Create Student";
+}
+<h2>Create Student</h2>
+
+<form asp-controller="Student" asp-action="Create" method="post">
+    @Html.AntiForgeryToken()
+
+    <div style="margin-bottom:10px;">
+        <label for="txt_studentName">Student Name</label><br />
+        <input type="text" id="txt_studentName" name="studentName" value="" />
+    </div>
+
+    <div style="margin-bottom:10px;">
+        <label for="txt_email">Email</label><br />
+        <input type="text" id="txt_email" name="email" value="" />
+    </div>
+
+    <div style="margin-bottom:10px;">
+        <label for="sl_major">Major</label><br />
+        <select id="sl_major" name="major">
+            @{
+                var i = 0;
+            }
+            @foreach (var m in Model)
+            {
+                i++;
+                <option id="opt_@i" value="@m">@m</option>
+            }
+        </select>
+    </div>
+
+    <div style="margin-top:12px;">
+        <button type="submit" id="btn_save">Save</button>
+        <a id="btn_back" asp-controller="Student" asp-action="List">Back to List</a>
+    </div>
+</form>

@@ -1,0 +1,9 @@
+
+# Visual Studio / VS Code workspace cache
+.vs/
+
+# Cursor IDE (rules, local config — không nộp lên repo)
+.cursor/
+
+.vercel
+.env*.local

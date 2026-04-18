@@ -1,0 +1,93 @@
+@model SisScreenBag
+@{
+    ViewData["Title"] = "Student List";
+}
+<h2>Student List</h2>
+
+<div style="margin-bottom:12px;">
+    <a id="lnk_addNew" asp-controller="Student" asp-action="Create">Add New Student</a>
+</div>
+
+<form method="get" asp-controller="Student" asp-action="List" style="margin-bottom:12px;">
+    <select id="sl_major" name="major">
+        @if (string.IsNullOrEmpty(Model.TrackFilter))
+        {
+            <option id="opt_default" value="" selected>All Majors</option>
+        }
+        else
+        {
+            <option id="opt_default" value="">All Majors</option>
+        }
+        @{
+            var idx = 0;
+        }
+        @foreach (var m in Model.StudyTracks)
+        {
+            idx++;
+            if (Model.TrackFilter == m)
+            {
+                <option id="opt_@idx" value="@m" selected>@m</option>
+            }
+            else
+            {
+                <option id="opt_@idx" value="@m">@m</option>
+            }
+        }
+    </select>
+    <button type="submit" id="btn_filter">Filter</button>
+</form>
+
+<table border="1" cellpadding="6" cellspacing="0">
+    <thead>
+    <tr>
+        <th>StudentId</th>
+        <th>StudentName</th>
+        <th>Email</th>
+        <th>Major</th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var s in Model.LearnerRows)
+    {
+        <tr>
+            <td id="td_studentId_@s.StudentId">@s.StudentId</td>
+            <td id="td_studentName_@s.StudentId">
+                <a id="a_@s.StudentId" asp-controller="Student" asp-action="List" asp-route-major="@Model.TrackFilter" asp-route-selectedStudentId="@s.StudentId">@s.StudentName</a>
+            </td>
+            <td id="td_email_@s.StudentId">@s.Email</td>
+            <td id="td_major_@s.StudentId">@s.Major</td>
+        </tr>
+    }
+    </tbody>
+</table>
+
+<div style="margin-top:20px;">
+    <div style="margin-bottom:8px;">
+        Registered courses: <span id="span_regCount">@Model.TapeRowCount</span>
+        - Total credits: <span id="span_totalCredits">@Model.TapeCreditSum</span>
+    </div>
+
+    <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+        <tr>
+            <th>RegId</th>
+            <th>CourseCode</th>
+            <th>CourseName</th>
+            <th>Credits</th>
+            <th>Semester</th>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var r in Model.EnrollmentTape)
+        {
+            <tr>
+                <td id="td_regId_@r.RegId">@r.RegId</td>
+                <td id="td_courseCode_@r.RegId">@r.CourseCode</td>
+                <td id="td_courseName_@r.RegId">@r.CourseName</td>
+                <td id="td_credits_@r.RegId">@r.Credits</td>
+                <td id="td_semester_@r.RegId">@r.Semester</td>
+            </tr>
+        }
+        </tbody>
+    </table>
+</div>

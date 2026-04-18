@@ -1,0 +1,49 @@
+@model RecipeVinhHnt
+@{
+    ViewData["Title"] = "Create Recipe";
+    var products = ViewBag.Products as IEnumerable<ProductTaiLd> ?? new List<ProductTaiLd>();
+}
+
+<h2>Create Recipe</h2>
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="mb-3">
+                <label asp-for="ProductID" class="form-label">Sản phẩm</label>
+                <select asp-for="ProductID" class="form-select" asp-items="@(new SelectList(products, "ProductID", "Name"))">
+                    <option value="">-- Chọn sản phẩm --</option>
+                </select>
+                <span asp-validation-for="ProductID" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="IngredientID" class="form-label">Nguyên liệu</label>
+                <select asp-for="IngredientID" class="form-select" asp-items="@(new SelectList(products, "ProductID", "Name"))">
+                    <option value="">-- Chọn nguyên liệu --</option>
+                </select>
+                <span asp-validation-for="IngredientID" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Quantity" class="form-label">Số lượng</label>
+                <input asp-for="Quantity" class="form-control" type="number" step="0.01" />
+                <span asp-validation-for="Quantity" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Unit" class="form-label">Đơn vị</label>
+                <input asp-for="Unit" class="form-control" />
+                <span asp-validation-for="Unit" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Version" class="form-label">Version</label>
+                <input asp-for="Version" class="form-control" type="number" value="1" />
+            </div>
+            <button type="submit" class="btn btn-primary">Create</button>
+            <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

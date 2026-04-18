@@ -1,0 +1,15 @@
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\bin\Release\net8.0\Q1.exe
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\bin\Release\net8.0\Q1.deps.json
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\bin\Release\net8.0\Q1.runtimeconfig.json
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\bin\Release\net8.0\Q1.dll
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\bin\Release\net8.0\Q1.pdb
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\obj\Release\net8.0\Q1.GeneratedMSBuildEditorConfig.editorconfig
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\obj\Release\net8.0\Q1.AssemblyInfoInputs.cache
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\obj\Release\net8.0\Q1.AssemblyInfo.cs
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\obj\Release\net8.0\Q1.csproj.CoreCompileInputs.cache
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\obj\Release\net8.0\Q1.sourcelink.json
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\obj\Release\net8.0\Q1.dll
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\obj\Release\net8.0\refint\Q1.dll
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\obj\Release\net8.0\Q1.pdb
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\obj\Release\net8.0\Q1.genruntimeconfig.cache
+E:\FPT\PRN222\PE_PRN222_GivenSolution\PE_PRN222_GivenSolution\Q1\obj\Release\net8.0\ref\Q1.dll

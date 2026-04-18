@@ -1,0 +1,36 @@
+@model RecipeVinhHnt
+@{
+    ViewData["Title"] = "Details Recipe";
+}
+
+<h2>Details Recipe</h2>
+<hr />
+<dl class="row">
+    <dt class="col-sm-3">RecipeID</dt>
+    <dd class="col-sm-9">@Model.RecipeID</dd>
+
+    <dt class="col-sm-3">Sản phẩm</dt>
+    <dd class="col-sm-9">@(Model.Product?.Name ?? "-")</dd>
+
+    <dt class="col-sm-3">Nguyên liệu</dt>
+    <dd class="col-sm-9">@(Model.Ingredient?.Name ?? "-")</dd>
+
+    <dt class="col-sm-3">Số lượng</dt>
+    <dd class="col-sm-9">@Model.Quantity</dd>
+
+    <dt class="col-sm-3">Đơn vị</dt>
+    <dd class="col-sm-9">@Model.Unit</dd>
+
+    <dt class="col-sm-3">Version</dt>
+    <dd class="col-sm-9">@Model.Version</dd>
+
+    <dt class="col-sm-3">Ngày tạo</dt>
+    <dd class="col-sm-9">@(Model.CreatedAt?.ToString("dd/MM/yyyy HH:mm"))</dd>
+</dl>
+<div>
+    @if (User.IsInRole("Admin") || User.IsInRole("Administrator") || User.IsInRole("Staff"))
+    {
+        <a asp-action="Edit" asp-route-id="@Model.RecipeID" class="btn btn-primary">Edit</a>
+    }
+    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+</div>

@@ -1,0 +1,14 @@
+@{
+    ViewData["Title"] = "Truy cập bị từ chối";
+}
+
+<div class="container py-5 text-center">
+    <div class="card border-0 shadow-sm mx-auto" style="max-width: 400px;">
+        <div class="card-body p-5">
+            <h2 class="text-danger mb-3">Truy cập bị từ chối</h2>
+            <p class="text-muted">Bạn không có quyền thực hiện thao tác này.</p>
+            <a asp-controller="Recipes" asp-action="Index" class="btn btn-primary mt-3">Về danh sách Recipes</a>
+            <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary mt-3 ms-2">Về Trang chủ</a>
+        </div>
+    </div>
+</div>

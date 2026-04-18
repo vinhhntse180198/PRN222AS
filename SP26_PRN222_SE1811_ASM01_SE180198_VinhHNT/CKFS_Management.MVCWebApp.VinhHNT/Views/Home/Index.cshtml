@@ -1,0 +1,124 @@
+@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<!-- Hero -->
+<section class="relative overflow-hidden bg-gradient-to-br from-[#f0f9ff] via-white to-[#e0f2fe]">
+    <div class="container mx-auto px-4 py-16 md:py-24">
+        <div class="max-w-2xl">
+            <h1 class="text-4xl md:text-5xl font-bold text-[#0f172a] leading-tight mb-6">
+                Quản lý Bếp trung tâm và Franchise
+                <span class="text-[#0ea5e9]"> toàn diện</span>
+            </h1>
+            <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                Tự động hóa vận hành, số hóa công thức và kiểm soát chất lượng đồng nhất cho toàn chuỗi cửa hàng với công nghệ hiện đại.
+            </p>
+            <div class="flex flex-wrap gap-4">
+                <a asp-controller="RecipesVinhHnts" asp-action="Index" class="inline-flex items-center gap-2 px-6 py-3.5 font-semibold text-white rounded-lg bg-[#0ea5e9] hover:bg-[#0284c7] transition shadow-lg shadow-blue-200">
+                    Bắt đầu ngay
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
+                </a>
+                <a asp-controller="Home" asp-action="Privacy" class="inline-flex items-center gap-2 px-6 py-3.5 font-semibold text-[#0f172a] bg-white border-2 border-gray-200 rounded-lg hover:border-[#0ea5e9] hover:text-[#0ea5e9] transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z" /></svg>
+                    Xem thêm
+                </a>
+            </div>
+            <p class="mt-8 text-sm text-gray-500 flex items-center gap-2">
+                <span class="flex -space-x-2">
+                    <span class="w-8 h-8 rounded-full bg-blue-200 border-2 border-white"></span>
+                    <span class="w-8 h-8 rounded-full bg-blue-300 border-2 border-white"></span>
+                    <span class="w-8 h-8 rounded-full bg-blue-400 border-2 border-white"></span>
+                </span>
+                Hệ thống quản lý công thức & bếp trung tâm cho chuỗi cửa hàng
+            </p>
+        </div>
+    </div>
+    <div class="absolute top-20 right-0 w-1/3 h-64 bg-gradient-to-l from-blue-100/50 to-transparent rounded-l-full hidden lg:block"></div>
+</section>
+
+<!-- Features -->
+<section id="features" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+            <h2 class="text-3xl md:text-4xl font-bold text-[#0f172a] mb-4">Tính năng đột phá cho chuỗi nhà hàng</h2>
+            <p class="text-gray-600">
+                Hệ thống tích hợp mọi công cụ cần thiết để bạn mở rộng quy mô kinh doanh, đảm bảo tính nhất quán trên toàn hệ thống.
+            </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="group p-6 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-lg hover:border-blue-100 transition">
+                <div class="w-12 h-12 rounded-xl bg-[#f0f9ff] text-[#0ea5e9] flex items-center justify-center mb-4 group-hover:bg-[#0ea5e9] group-hover:text-white transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
+                </div>
+                <h3 class="font-bold text-[#0f172a] text-lg mb-2">Số hóa công thức</h3>
+                <p class="text-gray-600 text-sm">Quản lý công thức chuẩn, nguyên liệu và định lượng cho từng món, đồng nhất toàn chuỗi.</p>
+            </div>
+            <div class="group p-6 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-lg hover:border-blue-100 transition">
+                <div class="w-12 h-12 rounded-xl bg-[#f0f9ff] text-[#0ea5e9] flex items-center justify-center mb-4 group-hover:bg-[#0ea5e9] group-hover:text-white transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
+                </div>
+                <h3 class="font-bold text-[#0f172a] text-lg mb-2">Kiểm soát Franchise</h3>
+                <p class="text-gray-600 text-sm">Đồng bộ menu, giá và quy trình giữa bếp trung tâm và các cửa hàng franchise.</p>
+            </div>
+            <div class="group p-6 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-lg hover:border-blue-100 transition">
+                <div class="w-12 h-12 rounded-xl bg-[#f0f9ff] text-[#0ea5e9] flex items-center justify-center mb-4 group-hover:bg-[#0ea5e9] group-hover:text-white transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" /></svg>
+                </div>
+                <h3 class="font-bold text-[#0f172a] text-lg mb-2">Cung ứng & định lượng</h3>
+                <p class="text-gray-600 text-sm">Tính toán nguyên liệu theo công thức, hỗ trợ dự trù và đặt hàng cho bếp trung tâm.</p>
+            </div>
+            <div class="group p-6 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-lg hover:border-blue-100 transition">
+                <div class="w-12 h-12 rounded-xl bg-[#f0f9ff] text-[#0ea5e9] flex items-center justify-center mb-4 group-hover:bg-[#0ea5e9] group-hover:text-white transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+                </div>
+                <h3 class="font-bold text-[#0f172a] text-lg mb-2">Báo cáo thời gian thực</h3>
+                <p class="text-gray-600 text-sm">Theo dõi hiệu suất bếp, lượng tiêu thụ và chất lượng theo từng cửa hàng.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Process -->
+<section class="py-16 md:py-24 bg-[#f8fafc]">
+    <div class="container mx-auto px-4">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+            <h2 class="text-3xl md:text-4xl font-bold text-[#0f172a] mb-4">Quy trình vận hành tối ưu</h2>
+            <p class="text-gray-600">Chỉ với 3 bước đơn giản để quản trị toàn bộ hệ thống bếp trung tâm và franchise.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="text-center p-8 rounded-2xl bg-white border border-gray-100 shadow-sm">
+                <div class="w-16 h-16 rounded-full bg-[#0ea5e9] text-white flex items-center justify-center mx-auto mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                </div>
+                <h3 class="font-bold text-[#0f172a] text-xl mb-2">Bếp Trung Tâm</h3>
+                <p class="text-gray-600 text-sm">Chuẩn hóa công thức, định lượng và quy trình chế biến tại bếp trung tâm.</p>
+            </div>
+            <div class="text-center p-8 rounded-2xl bg-white border border-gray-100 shadow-sm">
+                <div class="w-16 h-16 rounded-full bg-[#0ea5e9] text-white flex items-center justify-center mx-auto mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6m0 0l7-7" /></svg>
+                </div>
+                <h3 class="font-bold text-[#0f172a] text-xl mb-2">Phân phối thông minh</h3>
+                <p class="text-gray-600 text-sm">Đồng bộ nguyên liệu và bán thành phẩm từ bếp trung tâm tới các cửa hàng.</p>
+            </div>
+            <div class="text-center p-8 rounded-2xl bg-white border border-gray-100 shadow-sm">
+                <div class="w-16 h-16 rounded-full bg-[#0ea5e9] text-white flex items-center justify-center mx-auto mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
+                </div>
+                <h3 class="font-bold text-[#0f172a] text-xl mb-2">Vận hành cửa hàng</h3>
+                <p class="text-gray-600 text-sm">Cửa hàng franchise vận hành theo chuẩn, đảm bảo chất lượng đồng nhất.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section id="contact" class="py-16 md:py-20 bg-white">
+    <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold text-[#0f172a] mb-4">Sẵn sàng bắt đầu?</h2>
+        <p class="text-gray-600 mb-8 max-w-xl mx-auto">Quản lý công thức và bếp trung tâm ngay hôm nay. Đăng nhập để truy cập module Công thức.</p>
+        <a asp-controller="RecipesVinhHnts" asp-action="Index" class="inline-flex items-center gap-2 px-8 py-4 font-semibold text-white rounded-xl bg-[#0ea5e9] hover:bg-[#0284c7] transition shadow-lg shadow-blue-200">
+            Vào Công thức
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
+        </a>
+    </div>
+</section>
