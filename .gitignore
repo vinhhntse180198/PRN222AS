@@ -1,4 +1,2 @@
-
-
-#Ignore cursor AI rules
-.cursor\rules\codacy.mdc
+# Cursor IDE (không đưa lên remote)
+.cursor/
